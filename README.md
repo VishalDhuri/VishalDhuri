@@ -2,7 +2,7 @@
 
 Work🏗️ : 
 
-   • Previously - Web Developer Intern at [Prodigy Infotech](https://www.linkedin.com/company/prodigy-infotech/) 
+   • Current - Software Development Intern at [Prodigy Infotech](https://www.linkedin.com/company/prodigy-infotech/) 
 
 Connect with me🤝: 
 
