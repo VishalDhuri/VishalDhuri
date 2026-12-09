@@ -12,4 +12,4 @@ Connect with me🤝:
 
    • LinkedIn: [@VishalDhuri57](https://www.linkedin.com/in/vishal-dhuri-1a068026b)
 
-   • Instagram: [@justvishaalll_](https://www.instagram.com/justvishaalll_/)
+   • Instagram: [@UnscriptedVishal](https://www.instagram.com/unscriptedvishal_/)
