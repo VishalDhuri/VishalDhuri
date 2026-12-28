@@ -4,7 +4,7 @@ Work🏗️ :
 
    • Software Development Intern at [Prodigy Infotech](https://www.linkedin.com/company/prodigy-infotech/) 
    
-   • Previously - MManagement Information System- Trainee at [Impact Communications Pvt. Ltd.](https://www.linkedin.com/company/impact-communications_4)
+   • Previously - Management Information System- Trainee at [Impact Communications Pvt. Ltd.](https://www.linkedin.com/company/impact-communications_4)
 
 Connect with me🤝: 
 
